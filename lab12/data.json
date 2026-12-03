@@ -1,0 +1,5 @@
+[
+  {"id": 1, "title": "Монстера", "category": "лиственные", "amount": 3, "completed": false},
+  {"id": 2, "title": "Алоэ", "category": "суккуленты", "amount": 4, "completed": true},
+  {"id": 3, "title": "Фикус", "category": "лиственные", "amount": 2, "completed": true}
+]
